@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you reference this preregistration atlas, please cite it as below."
+type: article
+title: "Master Multi-Messenger Blind Preregistration and Quantitative Falsification Atlas for Tau Core Across Sixty Decades of Energy: Particle Physics, Primordial Cosmology, Galactic Dynamics, Strong Lensing, and Quantum-Gravity Lorentz Isotropy"
+version: 1.0.0
+date-released: 2026-11-27
+authors:
+  - family-names: "Olcsák"
+    given-names: "József"
+    orcid: "https://orcid.org/0009-0003-7311-6522"
+keywords:
+  - "Tau Core"
+  - "blind preregistration"
+  - "Spin(10) proton decay"
+  - "Starobinsky inflation"
+  - "Euclid weak lensing"
+  - "Kodama-Hayward acceleration"
+  - "24-cell Lorentz invariance"

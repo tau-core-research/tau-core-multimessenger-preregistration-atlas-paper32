@@ -1,0 +1,874 @@
+{
+  "paper": "Tau Core Paper 32 (v1.0.0) \u2014 Master Multi-Messenger Blind Preregistration and Quantitative Falsification Atlas",
+  "preregistration_date_utc": "2026-11-27",
+  "status": "PASS_STAGE_A_REV3",
+  "NATURE_LEVEL_CLOSURE": false,
+  "paper32_new_free_parameters_k": 0,
+  "upstream_conditional_parameter_accounting": {
+    "core_algebraic_k0_invariants": "r_seed = 1/4 = 0.25, alpha_OCSR = 5*sqrt(3)/24 = 0.360844, Omega_A/Omega_b = (213*sqrt(3)-20)/65 = 5.368105, ell_*/ell_P = sqrt(24*pi) = 8.683215, M_inf/M_Pl = 5/(12288*pi^3) = 1.312318e-05, s_plaq = 6*pi k_B = 18.849556 k_B, Spin(10) d=6 Clebsch ratios, W(F_4) r<=5 isotropy",
+    "sector_I_Spin10_Yukawa_and_SUSY": "PH16_a13_h23 Z_6 subset 2T texture fits 16 effective real GUT Yukawa parameters to 18 low-energy fermion observables (dof = 2); Branch II Split-SUSY specifies (tan(beta), M_sq, M_w, mu) + bilinear-RPV m_nu^RPV in [1.19e-14, 3.56e-9] eV",
+    "sector_II_conditional_extensions": "Baseline Starobinsky-K_4 Presc. I is k = 0; conditional 2-field kination ceiling adds k_UV,eff = 1 (log10 f_phi = -8.8 after COBE A_s lock); conditional K_4 low-ell scar adds k_IC = 1 (N_tot)",
+    "sector_III_IV_AeST_and_void_clock": "Surviving void-volume H2_vol_p1 fixes alpha = alpha_OCSR (k = 0) or fits alpha_hat = 0.397 +- 0.126 (k = 1 check); Paper 29 nonseparable AeST condensate Jeans/weak-lensing benchmark uses locked fiducial (K_B = 0.05, lambda_0 = 50.0, K_2 = 100.0, mu_0 = 0.65 Mpc^-1, d_c = 2.2e-06 [24-cell candidates 1.875e-6, 2.061e-6], alpha_lam = 2.0, alpha_disf = 1.0)"
+  },
+  "epistemic_scope_statement": "Strict separation enforced across PROVEN mathematical/algebraic theorems, PROVEN NO-GO self-corrections (including Paper 28's supersession of legacy P7b unscreened linear ISW, Paper 23 v12.0's Planck theta_* rejection of unmodulated H2a_p0 / unstitched Forward H2-Sachs in favor of void-volume H2_vol_p1, Paper 26/29's axion birefringence no-go, Paper 30's G_422D, minimal Branch I leptogenesis, and high-tan(beta) Split-SUSY no-gos, and Paper 29's bare a = ell_* 24-cell lattice-matching no-go), CONDITIONAL physical predictions M1-M18, and OPEN UV/non-perturbative frontiers. Retrospective archival benchmarks are NEVER counted as blind prospective holdouts.",
+  "frozen_fundamental_invariants": {
+    "r_seed": 0.25,
+    "u_rapidity": 0.07216878364870322,
+    "alpha_OCSR": 0.3608439182435161,
+    "c_mix": 0.17445763018700947,
+    "Omega_A_over_Omega_b": 5.368104954033397,
+    "m_eff_hat_COCA": 2.120547813093838,
+    "ell_star_over_ell_P": 8.683215054699211,
+    "ell_star_m": 1.4034289956009619e-34,
+    "M_star_GeV": 1.406034389613687e+18,
+    "M_Pl_reduced_GeV": 2.435323e+18,
+    "s_plaquette_kB": 18.84955592153876,
+    "theta_star_locked_background": {
+      "H0_kms_Mpc": 67.070838,
+      "Omega_b0_h2": 0.0224,
+      "Omega_m0": 0.317096,
+      "a0_KH_z0_ms2": 8.960860013067703e-11,
+      "z_dip_eq_z_acc": 0.627045
+    },
+    "Planck_PR3_reference_background": {
+      "H0_kms_Mpc": 67.36,
+      "Omega_m0": 0.3153,
+      "a0_KH_z0_ms2": 9.01539775181563e-11,
+      "z_dip_eq_z_acc": 0.631556
+    }
+  },
+  "gates_1_and_3_verification": {
+    "gate1A_spin10_clifford_proton_decay": {
+      "tr16_TdT_verified": 2.0,
+      "exact_4f_coeffs": {
+        "O1_XY": 1.9999999999999996,
+        "O1_XpYp": 0.0,
+        "O2_XY": 0.9999999999999998,
+        "O2_XpYp": 0.9999999999999998,
+        "O3_XY": -0.9999999999999998,
+        "O3_XpYp": -0.9999999999999998
+      },
+      "minimal_SU5_I3_Aoki17": {
+        "tau_epi0_yr": 1.6662777444858802e+35,
+        "ratio_nu_pip_over_epi0": 0.38765,
+        "ratio_e_eta_over_epi0": 0.26014
+      },
+      "minimal_SU5_Cabibbo_Aoki17": {
+        "tau_epi0_yr": 1.7372905642162035e+35,
+        "ratio_nu_pip_over_epi0": 0.3837
+      },
+      "minimal_Spin10_I3_Aoki17": {
+        "tau_epi0_yr": 1.055569418608338e+35,
+        "ratio_nu_pip_over_epi0": 0.98228,
+        "ratio_e_eta_over_epi0": 0.16515
+      },
+      "minimal_Spin10_Cabibbo_Aoki17": {
+        "tau_epi0_yr": 1.0836292078717468e+35,
+        "ratio_nu_pip_over_epi0": 0.95733
+      },
+      "gate1A_pass": true
+    },
+    "gate1B_starobinsky_rk4_and_qcd_axion": {
+      "M_inf_over_MPl_exact": 1.3123182956217241e-05,
+      "M_inf_GeV": 31959189286483.84,
+      "N_star": 51.41246069702811,
+      "phi_star_over_MPl_RK4": 5.242237,
+      "phi_end_over_MPl_RK4": 0.614644,
+      "eps1_star": 0.0002593225903091411,
+      "eps2_star": 0.037477,
+      "eps3_star": 0.018882,
+      "n_s_LO_RK4": 0.962005,
+      "n_s_NLO_StewartLyth": 0.962506,
+      "n_s_Paper24_trunc_ref": 0.961989,
+      "r_LO_16eps1": 0.004149,
+      "r_NLO_StewartLyth": 0.004036,
+      "r_Paper24_conv": 0.004263,
+      "A_s_RK4": 2.101147602223001e-09,
+      "f_a_GeV": 22017592965.626373,
+      "m_a_meV": 0.258475,
+      "T_osc_GeV": 1.7653,
+      "theta_rec_WKB_max_rad": 8.297943633992546e-18,
+      "beta_CMB_WKB_exact_deg": 2.0614620397189359e-19,
+      "beta_CMB_Paper29_conservative_upper_deg": 2.3662571738057754e-17,
+      "gate1B_pass": true
+    },
+    "gate1C_kodama_hayward_wiltshire_and_jeans": {
+      "a0_KH_equivalence_max_rel_err": 3.7538167561883164e-16,
+      "z_dip_PlanckPR3_Om03153": 0.631556,
+      "a0_dip_over_a0_0_PR3": 0.93855,
+      "a0_z3_over_a0_0_PR3": 1.6428,
+      "a0_z5_over_a0_0_PR3": 2.7968,
+      "z_dip_TauThetaStar_Om03171": 0.627045,
+      "a0_dip_over_a0_0_Tau": 0.938975,
+      "a0_z3_over_a0_0_Tau": 1.649,
+      "a0_z5_over_a0_0_Tau": 2.8089,
+      "a0_KH_z0_PR3_ms2": 9.01539775181563e-11,
+      "a0_KH_z0_Tau_ms2": 8.960860013067703e-11,
+      "wiltshire_closed_vs_quad_max_diff": 1.554312234475219e-14,
+      "wiltshire_2009_fv0_0762_w0_app": -0.757856,
+      "H2_vol_p1_and_H2a_z0_w0_app_exact": -0.899551,
+      "H2_vol_p1_alphaOCSR_CPL_0p02_1p20": [
+        -0.8889,
+        -0.2579
+      ],
+      "H2_vol_p1_fv_at_zstar_1089p92": 8.683e-05,
+      "H2a_z0_w0_app_total_fluid": -0.931223,
+      "exact_3x3_jeans_epochs": [
+        {
+          "epoch": "Equality",
+          "z": 3409.52,
+          "c_s_ad_kms": 444.654,
+          "k_J_exact_com_Mpc_inv": 5.6491,
+          "M_J_A_condensate_Msun": 24042571962.24371,
+          "M_J_tot_matter_Msun": 28521353984.599472
+        },
+        {
+          "epoch": "CMB",
+          "z": 1089.0,
+          "c_s_ad_kms": 444.655,
+          "k_J_exact_com_Mpc_inv": 3.1938,
+          "M_J_A_condensate_Msun": 133041216592.0607,
+          "M_J_tot_matter_Msun": 157824863285.12662
+        },
+        {
+          "epoch": "CosmicNoon",
+          "z": 2.0,
+          "c_s_ad_kms": 318.539,
+          "k_J_exact_com_Mpc_inv": 0.2362,
+          "M_J_A_condensate_Msun": 328916073602371.2,
+          "M_J_tot_matter_Msun": 390188361759709.75
+        },
+        {
+          "epoch": "Present",
+          "z": 0.0,
+          "c_s_ad_kms": 66.162,
+          "k_J_exact_com_Mpc_inv": 0.6565,
+          "M_J_A_condensate_Msun": 15314906191205.064,
+          "M_J_tot_matter_Msun": 18167850819215.363
+        }
+      ],
+      "M_J_A_eq_Msun": 24042571962.24371,
+      "min_k_J_com_Mpc_inv": 0.2362,
+      "gate1C_pass": true
+    },
+    "gate1D_wf4_24cell_isotropy_and_d8_liv": {
+      "WF4_order": 1152,
+      "WF4_group_closure_and_24cell_vertex_perm_verified": true,
+      "B4_order": 384,
+      "dim_inv_O4_r1_to_8": [
+        0,
+        1,
+        0,
+        3,
+        0,
+        15,
+        0,
+        105
+      ],
+      "dim_inv_SO4_r1_to_8": [
+        0,
+        1,
+        0,
+        4,
+        0,
+        25,
+        0,
+        196
+      ],
+      "dim_inv_B4_r1_to_8": [
+        0,
+        1,
+        0,
+        4,
+        0,
+        31,
+        0,
+        379
+      ],
+      "dim_inv_WF4_r1_to_8": [
+        0,
+        1,
+        0,
+        3,
+        0,
+        16,
+        0,
+        148
+      ],
+      "dim_inv_WF4_chiral_SO4_r1_to_8": [
+        0,
+        1,
+        0,
+        4,
+        0,
+        26,
+        0,
+        274
+      ],
+      "jacob_piran_n1_10TeV_EPl_benchmark_sec": 58.6199,
+      "LHAASO_18TeV_d8_dvg_over_c": 6.715003709442397e-56,
+      "LHAASO_18TeV_d8_dt_sec": 6.021446206878025e-39,
+      "GZK_100EeV_d8_dvg_over_c": 6.396703731750493e-29,
+      "gate1D_pass": true
+    },
+    "gate1E_strong_gravity_bh_and_remnant": {
+      "sgr_a_star_shadow_uas": 52.1062,
+      "sgr_a_star_qumond_screen_1p5rs": 5.533005376599959e-34,
+      "m87_star_shadow_uas": 39.6893,
+      "m87_star_qumond_screen_1p5rs": 1.3547364662315277e-27,
+      "m87_star_hayward_corr_1p5rs": 1.5836298759762932e-95,
+      "m87_ell_tau_kpc_PR3": 3.1701,
+      "m87_ell_tau_kpc_TauThetaStar": 3.1798,
+      "M_rem_over_M_Planck": 11.279827,
+      "S_rem_over_kB": 710.611517,
+      "gate1E_pass": true
+    },
+    "gate3_invariance_and_limiting_cases": {
+      "d6_U3_flavor_reparameterization_max_rel_err": 1.910316601983102e-15,
+      "choquet_stochastic_dominance_sup_A_ISW": 1.41421356,
+      "alpha_OCSR_to_0_w0_app_exact": -1.0,
+      "ell_star_to_0_Hawking_ratio_exact": 1.0,
+      "classical_1902_Jeans_fluid_limit_rel_err": 1.5000978237367237e-12,
+      "gate3_pass": true
+    }
+  },
+  "legacy_P1_to_P7_reconciliation": [
+    {
+      "legacy_id": "P1 (2026-11-13)",
+      "atlas_id": "M10",
+      "status_transition": "RETAINED & EXTENDED (Papers 21, 29)",
+      "reconciliation_summary": "Relaxed massive cluster weak-lensing median M_pred/M_WL in [0.88, 1.12] (M_500 >= 2e14 M_sun, N >= 100) retained verbatim; extended with Paper 21/29 collisional Virial-Bernoulli AGN gas-escape boundary for T_X < 2.5 keV groups and 3-field Schur BVP screening."
+    },
+    {
+      "legacy_id": "P2 (2026-11-13)",
+      "atlas_id": "M12",
+      "status_transition": "RETAINED, REFINED & UNIFIED WITH P7a (Papers 21, 23)",
+      "reconciliation_summary": "High-z outer-disk acceleration boost refined from v18's higher-Omega_m0 (~0.325) rounded 1.66 / 2.86 to exact canonical ratios a_0^KH(z)/a_0^KH(0) = 1.643-1.649 (z=3) and 2.797-2.809 (z=5) across Om0 = 0.3153-0.3171 (vs static MOND 1.00 and monotonic H(z)/H_0), unified with the exact z_dip == z_acc inflection trajectory."
+    },
+    {
+      "legacy_id": "P3 (2026-11-13)",
+      "atlas_id": "M13",
+      "status_transition": "RETAINED VERBATIM (Paper 21)",
+      "reconciliation_summary": "Gaia DR4 6D RV-vetted halo wide binaries (R_GC >= 20 kpc or |z_GC| >= 5 kpc, s = 5-15 kAU): velocity boost gamma_g in [1.59, 1.81], falsified if gamma_g < 1.10 at >3 sigma."
+    },
+    {
+      "legacy_id": "P4 (2026-11-13)",
+      "atlas_id": "M18",
+      "status_transition": "RETAINED & HARDENED WITH PPN CLOSURE (Papers 27, 28)",
+      "reconciliation_summary": "SKA/IPTA DR3 24.21 ns 3D pulsar-distance clock-shift correlation and zero scalar breathing GW mode joined with Paper 27/28 preferred-frame PPN bounds (alpha_1^PPN = alpha_2^PPN == 0 on two-channel Paper 28; |alpha_1^PPN| = 6.89e-10 on Paper 27)."
+    },
+    {
+      "legacy_id": "P5 (2026-11-15)",
+      "atlas_id": "M16",
+      "status_transition": "RETAINED & SCOPE-CLARIFIED (Paper 21 Addendum)",
+      "reconciliation_summary": "ngEHT/BHEX sub-uas Kerr photon rings (< 1.36e-27 QUMOND quadratic deviation at 1.5 r_s in M87*, < 5.53e-34 in Sgr A*) + M87 outer-halo transition ell_tau = 3.170-3.180 kpc; printed Hayward lapse explicitly noted as finite-Ricci non-C^3 at r=0 vs smooth PG 3-vector."
+    },
+    {
+      "legacy_id": "P6 (2026-11-15)",
+      "atlas_id": "M17",
+      "status_transition": "RETAINED VERBATIM (Paper 21)",
+      "reconciliation_summary": "LISA/ET/CE luminal Kerr ringdown (c_T = c_gamma = c), zero macroscopic wall echoes (|R_echo| < 10^-4), and non-decreasing horizon plaquettes Delta A_H >= 0."
+    },
+    {
+      "legacy_id": "P7 (2026-11-15)",
+      "atlas_id": "M11 & M12",
+      "status_transition": "SPLIT: P7a INFLECTION RETAINED (M12); P7b ISW SUPERSEDED BY PAPER 28 (M11)",
+      "reconciliation_summary": "P7a (z_acc == z_dip ~ 0.627-0.632 Kodama-Hayward inflection) is retained in M12. P7b's naive unscreened (1 + Omega_A/Omega_b) = 6.37 linear ISW factor was PROVEN NO-GO in Paper 28 (unshielded A_ISW = -4.09 hot-spot flip) and superseded by exact 4D Maxwell Weyl-shielded A_ISW^lin = +1.00 (vs DESI 0.984 +- 0.349), Choquet supervoid ceilings (<= sqrt(2) at g=1, <= 1.65 DES box, <= 2.07 z-spike), and Paper 29 Boltzmann Delta chi^2_ISW = 0.92 < 1."
+    }
+  ],
+  "upstream_repository_sha256_locks": [
+    {
+      "paper": "Paper 21",
+      "relative_workspace_path": "tau-core-black-hole-cosmology-duality-paper21/data/derived/paper21_bh_cosmology_duality_results.json",
+      "sha256": "9ae14175d11fe01071f383b399305352958c5b69cdaa35434676fa0e7d9c8361"
+    },
+    {
+      "paper": "Paper 23",
+      "relative_workspace_path": "tau-core-void-clocks-des2026-galactic-dip-paper23/data/C9_void_clock_timescape_apparent_w_results.json",
+      "sha256": "16d1f64efc158807e468bfd2e5399a8332a70de32a217fb1dcadf55208ff21c4"
+    },
+    {
+      "paper": "Paper 24",
+      "relative_workspace_path": "tau-core-uv-inflation-leptogenesis-cp-paper24/scripts/paper24_verification_results.json",
+      "sha256": "ee08d3df893b4e2c619cbbc2e235e5adccbec7812618fcccaacda7b2dc277de6"
+    },
+    {
+      "paper": "Paper 25",
+      "relative_workspace_path": "tau-core-charged-fermions-ckm-rg-paper25/scripts/paper25_verification_results.json",
+      "sha256": "7c4c8e74cfb117cda5a84b0c8107e0ab33c0c9e98bfe1d883bf71eb5cee6cf77"
+    },
+    {
+      "paper": "Paper 26",
+      "relative_workspace_path": "tau-core-strong-cp-axion-modular-paper26/scripts/paper26_verification_results.json",
+      "sha256": "ad853da8df3052397a2fbfe95b0d0f44ab8b717cf63d8c3190f4513e7f0d85f0"
+    },
+    {
+      "paper": "Paper 27",
+      "relative_workspace_path": "tau-core-continuum-lorentz-24cell-paper27/scripts/paper27_verification_results.json",
+      "sha256": "5ac2a2e6306bb9ed0dc0daae7eb2de33aa154808305aef645e713e7b23274020"
+    },
+    {
+      "paper": "Paper 28",
+      "relative_workspace_path": "tau-core-multiterminal-act-hubble-isw-paper28/paper28_verification_results.json",
+      "sha256": "4bdcc361a01e8a3ef3140d6b7298b8f2e9450a07ae87856618b5307d82a3aa1c"
+    },
+    {
+      "paper": "Paper 29 (FastPT/24-cell)",
+      "relative_workspace_path": "tau-core-frontier-closures-paper29/data/24cell_microscopic_dc_and_fastpt_lightcone.json",
+      "sha256": "443d88fcdc96657a99dc8a4af393730604fd63f0d308e5b25386900b07b00c5a"
+    },
+    {
+      "paper": "Paper 29 (Euclid IA/ISW)",
+      "relative_workspace_path": "tau-core-frontier-closures-paper29/data/euclid_ia_cosmo_marginalization_and_isw.json",
+      "sha256": "61fae77471ea7104ea4088c95f35f4ed6af04bcf04254e9b2b0c331779e4659d"
+    },
+    {
+      "paper": "Paper 29 (K4 Scar)",
+      "relative_workspace_path": "tau-core-frontier-closures-paper29/data/k4_morphogenesis_scar_results.json",
+      "sha256": "3451bcda1dc2d2d5b74457bcda1f08fb8e7d22a4c835a3453700bc87fe739f94"
+    },
+    {
+      "paper": "Paper 29 (Nonseparable AeST Jeans)",
+      "relative_workspace_path": "tau-core-frontier-closures-paper29/data/nonseparable_aest_triple_squeeze_resolution.json",
+      "sha256": "04f6ab3daa0965f0509f440f479450ff3193c1e5a32ba6d6673cd8e7a803ccd8"
+    },
+    {
+      "paper": "Paper 30 (Master)",
+      "relative_workspace_path": "tau-core-spin10-flavor-hierarchy-smg-paper30/data/paper30_master_verification_results.json",
+      "sha256": "65eddec259af1ed82da4e835f6d4bb34a28975cd79c98b02d8a8b33de9f6bbd7"
+    },
+    {
+      "paper": "Paper 30 (d=6 & Split-SUSY)",
+      "relative_workspace_path": "tau-core-spin10-flavor-hierarchy-smg-paper30/data/deep_proton_decay_d6_splitsusy_results.json",
+      "sha256": "82cbd2e929250b9f97e9070118842ea1de48e7a0788bd2e28daa9a3a4dd90434"
+    },
+    {
+      "paper": "Paper 30 (RPV & Branches)",
+      "relative_workspace_path": "tau-core-spin10-flavor-hierarchy-smg-paper30/data/survivor_branches_uv_phase_leptogenesis_rpv.json",
+      "sha256": "0a90bd62407f895c3bf164f437ef45322325434bea6c0078cdaecd491f7a86e2"
+    },
+    {
+      "paper": "Paper 31 (Strong Lensing)",
+      "relative_workspace_path": "tau-core-strong-lensing-perturbers-prereg-paper31/data/paper31_strong_lensing_prereg_results.json",
+      "sha256": "c37615c3b0e39cbda479219af2c53124eb55b6e2dc57e5546081b701db70fb74"
+    }
+  ],
+  "multimessenger_preregistration_atlas_M1_to_M18": [
+    {
+      "id": "M1",
+      "sector": "I. Particle Physics, Proton Decay & Flavor",
+      "source_papers": [
+        "Paper 25",
+        "Paper 30"
+      ],
+      "epistemic_tier": "CONDITIONAL (Branch II Favored vs Branch I Extended Resonant/Threshold)",
+      "observatories": [
+        "Hyper-Kamiokande",
+        "DUNE",
+        "JUNO"
+      ],
+      "observable": "Nucleon lifetimes tau(p -> pi+ nubar, K+ nubar, e+ pi0) & d=6 branching ratios",
+      "locked_prediction": {
+        "branch_II_favored_SplitSUSY": "Low-tan(beta) in [2.0, 2.6] with M_sq in [131.5, 214.1] TeV (extending down to 127.8 TeV at tan(beta) = 2.8 under +-1.5 GeV m_h theory uncertainty), M_w = 700 GeV, mu = +-2 TeV, m_h = 125.25 GeV, plus right-sign flavored N_2 leptogenesis (eta_B = +7.75e-11 unadjusted at central tan(beta) = 2.5, reaching observed Planck 6.12e-10 within T_rh <= 1.07e11 GeV or via Starobinsky N_1 decay 6.11e-10): dominant d=5 p -> pi+ nubar (tau_pi >= 3.9e32 yr SK -> 2.0e33 yr HK reach) + secondary p -> K+ nubar (~1.15e34 yr at SK edge); d=6 suppressed at tau(e+ pi0) ~ 3.6e36 yr.",
+        "branch_I_NonSUSY_G422_Dbroken_cpx": "Minimal zero-threshold D-broken Pati-Salam G422_Dbroken_cpx (M_PS = 1.71e11 GeV, M_U = 7.27e15 GeV): tau(p -> e+ pi0) = 5.66e34 yr (Aoki17) / 7.02e34 yr (Aoki22) [extending to 4.87e36 - 6.04e36 yr if +15_H threshold G422_Dbroken_cpx_plus_15 is active], with parameter-free Spin(10) PH16 branching ratios e+ pi0 : nubar pi+ : e+ eta : mu+ K0 : mu+ pi0 = 1.000 : 0.901 : 0.171 : 0.039 : 0.032 (vs minimal SU(5) 1.000 : 0.388 : 0.260). Note: minimal Branch I PH16 leptogenesis is PROVEN NO-GO in Paper 30 (2-flavor Nardi ODE eta_B = -1.13e-12 wrong sign; minimal Starobinsky decay eta_B <= 2.97e-15), requiring an extended resonant RH neutrino sector (delta_12 = 6.18e-4) + Z_16 PQ axion."
+      },
+      "falsification_threshold": "Minimal zero-threshold Branch I (G422_Dbroken_cpx) is falsified if Hyper-K reaches tau(e+ pi0) > 1.0e35 yr with zero events; ALL Spin(10) d=6 completions are falsified if Gamma(nubar pi+)/Gamma(e+ pi0) < 0.55 at >3 sigma; Branch II is falsified if collider/flavor data force tan(beta) >= 5 with minimal Split-SUSY Higgs matching (m_h >= 131.5 GeV, PROVEN NO-GO)."
+    },
+    {
+      "id": "M2",
+      "sector": "I. Particle Physics, Proton Decay & Flavor",
+      "source_papers": [
+        "Paper 24",
+        "Paper 30"
+      ],
+      "epistemic_tier": "CONDITIONAL (PH16_a13_h23 Z_6 subset 2T Texture; Supersedes Paper 24 Rank-2 Ansatz)",
+      "observatories": [
+        "DUNE",
+        "Hyper-Kamiokande",
+        "JUNO",
+        "LEGEND-1000",
+        "nEXO"
+      ],
+      "observable": "Leptonic Dirac CP phase delta_CP^l, ordering, sum m_nu & m_betabeta",
+      "locked_prediction": {
+        "ordering": "Normal Ordering (NO)",
+        "delta_CP_allowed_2sigma_deg": "[315, 360] U [0, 90] (Branch II SUSY_PH16_a13_h23 best fit 359.7 deg, chi^2 = 1.35 / 18 obs [2.25 - 2.84 / 18 obs on RG-rematched tan(beta) = 2.0 - 2.5 Split-SUSY]; Branch I Non-SUSY NS_PH16_a13_h23 best fit 359.1 deg, chi^2 = 0.030 / 18 obs)",
+        "delta_CP_excluded_quadrant_deg": "[180, 270] excluded at 3.15 sigma - 4.96 sigma (chi^2 = 11.28 at 270 deg, 25.93 at 180 deg; explicitly superseding Paper 24's earlier effective rank-2 K_4 delta_CP = -90/270 deg ansatz)",
+        "sum_m_nu_eV": "0.0610 - 0.0638 eV (Branch II SUSY_PH16_a13_h23); 0.0600 eV (Branch I NS_PH16_a13_h23); 0.0588 - 0.0592 eV (massless-nu_1 K_4 limit)",
+        "m_betabeta_meV": "0.93 - 1.04 meV (Branch II SUSY_PH16_a13_h23); 2.85 meV (Branch I NS_PH16_a13_h23); 1.48 - 3.76 meV (massless-nu_1 limit)"
+      },
+      "falsification_threshold": "PH16_a13_h23 Spin(10) flavor closure falsified if JUNO establishes Inverted Ordering at >3 sigma, if DUNE + Hyper-K measure delta_CP^l in [165, 255] deg at >3.5 sigma, or if LEGEND-1000/nEXO detects 0nu2beta with m_betabeta > 10 meV without sterile/heavy exchange."
+    },
+    {
+      "id": "M3",
+      "sector": "I. Particle Physics, Proton Decay & Flavor",
+      "source_papers": [
+        "Paper 28",
+        "Paper 29",
+        "Paper 30"
+      ],
+      "epistemic_tier": "CONDITIONAL (Branch II Bilinear RPV + AeST Condensate)",
+      "observatories": [
+        "LZ",
+        "XENONnT",
+        "PandaX-xT",
+        "XLZD",
+        "CTA"
+      ],
+      "observable": "WIMP nuclear-recoil cross section sigma_SI & indirect wino annihilation line",
+      "locked_prediction": {
+        "bilinear_RPV_window_m_nu_eV": "[1.19e-14, 3.56e-09] eV (5.48-decade open window, zero RPV proton decay)",
+        "wino_decay_lifetime_sec": "3.34e-7 s <= tau_w < 0.1 s (exact c*tau >= 100 m LHC Run-2/HL-LHC safe lower edge at m_nu^RPV = 3.56e-9 eV to pre-BBN upper edge at 1.19e-14 eV, spanning 5.48 decades)",
+        "gravitino_Trh_ceiling_GeV": "1.07e11 GeV (> 2.0e10 GeV needed for thermal N_2 leptogenesis)",
+        "WIMP_relic_fraction_pct": 0.0,
+        "AeST_condensate_DM_fraction_pct": 100.0,
+        "sigma_SI_WIMP_cm2": 0.0
+      },
+      "falsification_threshold": "Bilinear-RPV + 100% geometric AeST dark-sector closure falsified if LZ/XENONnT/XLZD confirms a >5 sigma WIMP nuclear-recoil signal above the coherent neutrino fog (Note: an unbroken-R-parity sub-branch at M_w = 700 GeV could contribute at most f_DM = 6.08% only if T_rh <= 2.73e8 GeV via non-thermal reheating)."
+    },
+    {
+      "id": "M4",
+      "sector": "I. Particle Physics, Proton Decay & Flavor",
+      "source_papers": [
+        "Paper 24",
+        "Paper 26",
+        "Paper 30"
+      ],
+      "epistemic_tier": "CONDITIONAL (Parity-Protected Hermiticity + Universal Split-SUSY Soft Terms)",
+      "observatories": [
+        "PSI n2EDM",
+        "SNS nEDM",
+        "TRIUMF TUCAN"
+      ],
+      "observable": "Permanent electric dipole moment of the neutron |d_n|",
+      "locked_prediction": {
+        "theta_QCD_tree_rad": 0.0,
+        "branch_II_1loop_SplitSUSY_theta_rad": "<= 4.09e-13 to 1.08e-12 rad (Paper 30 bridge1A conservative Mini-Split m_0 = 12 TeV, tan(beta) = 50 upper envelope for universal A_0 in [0, m_0]; decoupled even further to <= 1e-13 rad on the M_sq in [131.5, 214.1] TeV, tan(beta) in [2.0, 2.6] island)",
+        "predicted_abs_dn_e_cm": "<= 3.0e-28 e cm (Branch II conservative ceiling); ~1e-31 e cm (pure SM CKM); ~1e-49 e cm (Branch I Z_16 axion)"
+      },
+      "falsification_threshold": "Universal parity-protected Strong-CP closure falsified if PSI n2EDM / SNS nEDM detects |d_n| >= 1.0e-27 e cm at >5 sigma (which would diagnose either non-universal soft trilinears delta A ~ O(0.01-0.5), soft gaugino phase |phi_{M3}| > 10^-10, or unshielded Branch I D-breaking)."
+    },
+    {
+      "id": "M5",
+      "sector": "II. Inflation, Primordial Tensors & Low-ell CMB",
+      "source_papers": [
+        "Paper 24",
+        "Paper 28",
+        "Paper 29"
+      ],
+      "epistemic_tier": "CONDITIONAL (BC-UV-CW Starobinsky-K_4 Plateau)",
+      "observatories": [
+        "LiteBIRD",
+        "Simons Observatory",
+        "CMB-S4",
+        "BICEP Array"
+      ],
+      "observable": "Primordial tensor-to-scalar ratio r_{0.05}, scalar tilt n_s & running dn_s/d ln k",
+      "locked_prediction": {
+        "M_inf_over_MPl_exact": "5 / (12288 * pi^3) = 1.312318e-5",
+        "M_inf_GeV": 31959189286483.84,
+        "baseline_k0_PrescI": {
+          "N_star": 51.41246069702811,
+          "n_s_NLO_StewartLyth": 0.962506,
+          "n_s_LO_RK4": 0.962005,
+          "n_s_Paper24_trunc_ref": 0.961989,
+          "r_NLO_StewartLyth": 0.004036,
+          "r_LO_16eps1": 0.004149,
+          "r_Paper24_convention_ref": 0.004263,
+          "dn_s_dlnk": -0.000727,
+          "xi_H_2sigma_band": [
+            -0.00184,
+            0.00256
+          ]
+        },
+        "conditional_2field_kination_ceiling": {
+          "k_UV_eff": 1,
+          "parameter_note": "log10(f_phi/M_Pl) = -8.8 after COBE/Planck A_s normalization lock",
+          "n_s_max_2sigma_leptogenesis": 0.97292,
+          "r_at_benchmark": 0.00488
+        }
+      },
+      "falsification_threshold": "Starobinsky-K_4 inflation falsified at >3 sigma if LiteBIRD + CMB-S4 (sigma_r <= 0.0005-0.001) measures r < 0.0020 or r > 0.0080, OR measures n_s > 0.975 (exceeding even the conditional k_UV,eff = 1 two-field kination leptogenesis ceiling n_s <= 0.9729)."
+    },
+    {
+      "id": "M6",
+      "sector": "II. Inflation, Primordial Tensors & Low-ell CMB",
+      "source_papers": [
+        "Paper 26",
+        "Paper 29",
+        "Paper 30"
+      ],
+      "epistemic_tier": "PROVEN NO-GO (Axion Birefringence) + CONDITIONAL (Branch I Z_16 Haloscope)",
+      "observatories": [
+        "MADMAX",
+        "BREAD",
+        "ALPHA",
+        "LiteBIRD",
+        "Simons Observatory"
+      ],
+      "observable": "Post-inflationary Z_16 QCD axion mass m_a & isotropic CMB birefringence angle beta",
+      "locked_prediction": {
+        "branch_I_Z16_axion_f_a_GeV": 22017592965.626373,
+        "branch_I_Z16_axion_m_a_meV": 0.258475,
+        "branch_I_Z16_g_agamma_GeVinv": 3.9386e-14,
+        "branch_I_Z16_omega_a_h2": 0.001592,
+        "branch_I_Z16_Delta_Neff": 0.0317,
+        "axion_CMB_birefringence_WKB_exact_deg": 2.0614620397189359e-19,
+        "axion_CMB_birefringence_Paper29_upper_deg": 2.3662571738057754e-17
+      },
+      "falsification_threshold": "PROVEN NO-GO: Paper 26's Z_16 QCD axion CANNOT generate the ~0.30 deg Planck/ACT cosmic birefringence hint (|beta| <= 2.06e-19 deg with high-T instanton m_a(T) WKB damping from T_osc = 1.77 GeV, and <= 2.37e-17 deg even under Paper 29's constant-m_a T_osc = 1 GeV upper bound). If LiteBIRD confirms cosmological (dust-free, achromatic) beta = 0.30 +- 0.05 deg, any explanation must come from a separate ultralight ALP (m_phi <= 10^-28 eV) outside Tau Core k=0. Conversely, detection of a QCD axion outside m_a = 0.258 +- 0.015 meV falsifies Branch I Z_16."
+    },
+    {
+      "id": "M7",
+      "sector": "II. Inflation, Primordial Tensors & Low-ell CMB",
+      "source_papers": [
+        "Paper 21",
+        "Paper 29"
+      ],
+      "epistemic_tier": "CONDITIONAL (k_IC = 1 Total Plateau Duration N_tot in [55.62, 56.33])",
+      "observatories": [
+        "LiteBIRD"
+      ],
+      "observable": "Correlated low-ell CMB TT/EE suppression & ell ~ 7-11 acoustic overshoot",
+      "locked_prediction": {
+        "k_IC": 1,
+        "N_tot_quadrupole_band_efolds": [
+          55.621,
+          56.327
+        ],
+        "ell_0_horizon_scar_band": [
+          5.086,
+          10.309
+        ],
+        "r2_TT_with_ISW25_at_ell0_5p09": 0.4244,
+        "r2_EE_reion_proxy_at_ell0_5p09": 0.4207,
+        "low_ell_EE_caveat": "r2_EE_reion_proxy uses Paper 29's sharp reionization-shell proxy (chi_reion = 0.649 chi_LSS); full spin-2 Boltzmann low-ell EE transfer remains OPEN",
+        "peak_overshoot_ell7_11_ratio": 1.11,
+        "recombination_BB_ell80_ratio": 1.00036,
+        "Planck18_95CL_upper_bound_ell0": 20.0
+      },
+      "falsification_threshold": "Conditional K_4 morphogenesis-scar explanation of the low-TT quadrupole is falsified if cosmic-variance-limited LiteBIRD full-sky EE measures undisturbed C_2^EE >= 0.90 C_2^{EE,LCDM} without the correlated +8% to +11% overshoot at ell = 6-11 (which would force N_tot >= 57.3, making the TT quadrupole purely a cosmic-variance realization)."
+    },
+    {
+      "id": "M8",
+      "sector": "III. Cosmology, Dark Energy, Weak Lensing & Clusters",
+      "source_papers": [
+        "Paper 20",
+        "Paper 23",
+        "Paper 28"
+      ],
+      "epistemic_tier": "PROVEN NO-GO (Single-Clock Phantom & Unstitched H2a_p0) + CONDITIONAL (Void-Volume H2_vol_p1)",
+      "observatories": [
+        "DESI DR2/DR3",
+        "Nancy Grace Roman Space Telescope",
+        "Vera C. Rubin LSST"
+      ],
+      "observable": "Apparent CPL dark-energy projection (w_0^app, w_a^app) vs physical H(z_acc) inflection",
+      "locked_prediction": {
+        "true_vacuum_asymptote_w_DE": -1.0,
+        "surviving_v12_H2_vol_p1_z0_w0_app": -0.899551,
+        "surviving_v12_H2_vol_p1_alphaOCSR_CPL_0p02_1p20": [
+          -0.8889,
+          -0.2579
+        ],
+        "surviving_v12_fv_at_zstar_1089p92": 8.683e-05,
+        "joint_PantheonPlus_DESIBAO_Planck18_alpha_hat": "0.397 +- 0.126 (CAMB r_d, Delta chi^2 = -9.80; consistent with alpha_OCSR = 0.3608 at 0.29 sigma)",
+        "superseded_by_Planck_theta_star_in_v12": "Unmodulated constant-weight H2a_p0 (alpha = alpha_OCSR, CPL [-0.8843, -0.2042], Delta D_M(z_*) = +49.76 Mpc) and unstitched Forward H2-Sachs (CPL [-0.8885, -0.2782], Delta D_M(z_*) = +53.84 Mpc) fail Planck 100*theta_* without an artificial z = 2.5 stitch",
+        "physical_q_zero_redshift_PR3": 0.631556,
+        "physical_q_zero_redshift_Tau": 0.627045
+      },
+      "falsification_threshold": "Falsified if DESI DR3 + Roman + Rubin SNe Ia establish genuine phantom crossing w(z) < -1 at z > 0.5 simultaneously in purely radial BAO/chronometer H_parallel(z) (independent of integrated luminosity distances), OR reject void-volume-modulated H2_vol_p1 by pushing (w_0, w_a) outside the thawing fourth quadrant to w_0 > -0.75, w_a < -0.90 at >3 sigma after SN calibration homogenization."
+    },
+    {
+      "id": "M9",
+      "sector": "III. Cosmology, Dark Energy, Weak Lensing & Clusters",
+      "source_papers": [
+        "Paper 29"
+      ],
+      "epistemic_tier": "CONDITIONAL (c_S = 0 Disformal AeST Optical Metric, alpha_disf = 1)",
+      "observatories": [
+        "ESA Euclid (Stage-IV 15,000 deg^2)",
+        "Rubin LSST",
+        "Roman"
+      ],
+      "observable": "Scale-dependent tomographic cosmic-shear Weyl boost R_W(k, z) above k_vir(z) = (pi/2)/R_L(z)",
+      "locked_prediction": {
+        "fiducial_alpha_disf": 1.0,
+        "GG_GI_II_algebraic_decomposition": "R_W^2 * GG + R_W^1 * (GI + IG) + R_W^0 * II",
+        "SNR_7param_NLA_Euclid_alone": 5.44,
+        "SNR_7param_NLA_Euclid_plus_Planck18": 7.36,
+        "SNR_11param_FASTPT_TATT_AGN_Euclid_alone_ell1000": 4.81,
+        "SNR_11param_FASTPT_TATT_AGN_Euclid_plus_Planck18_ell1000": 6.33,
+        "SNR_64mock_ColesJones_11param_Euclid_alone": 3.36,
+        "SNR_64mock_ColesJones_11param_Euclid_plus_Planck18": 4.42,
+        "microscopic_24cell_dc_candidates": [
+          1.875e-06,
+          2.061e-06
+        ]
+      },
+      "falsification_threshold": "Disformal AeST weak-lensing sector falsified if Stage-IV Euclid DR2/DR3 tomographic cosmic shear (marginalized over 11-parameter 1-loop FAST-PT TATT + AGN feedback + Planck priors on ell <= 1000) constrains alpha_disf < 0.25 at >3 sigma."
+    },
+    {
+      "id": "M10",
+      "sector": "III. Cosmology, Dark Energy, Weak Lensing & Clusters",
+      "source_papers": [
+        "Paper 19",
+        "Paper 21",
+        "Paper 29"
+      ],
+      "epistemic_tier": "CONDITIONAL (Legacy P1 Extended)",
+      "observatories": [
+        "ESA Euclid",
+        "eROSITA",
+        "Chandra",
+        "XMM-Newton",
+        "Simons Observatory SZ"
+      ],
+      "observable": "Zero-parameter baryonic-to-weak-lensing mass ratio M_pred / M_WL in relaxed massive clusters",
+      "locked_prediction": {
+        "sample_cut": "M_500 >= 2.0e14 M_sun, z in [0.2, 1.2], centroid shift w < 0.01 R_500, N >= 100 new clusters",
+        "relaxed_median_Mpred_over_MWL_band": [
+          0.88,
+          1.12
+        ],
+        "low_mass_group_regime": "T_X < 2.5 keV groups obey collisional Virial-Bernoulli AGN gas-expulsion scaling"
+      },
+      "falsification_threshold": "Falsified at >3 sigma if the blind Euclid x eROSITA/Chandra relaxed massive cluster sample (zero overlap with the 165 retrospective F33/F42/F46/F49 clusters) yields median M_pred / M_WL outside [0.88, 1.12] at r_2500 or R_500."
+    },
+    {
+      "id": "M11",
+      "sector": "III. Cosmology, Dark Energy, Weak Lensing & Clusters",
+      "source_papers": [
+        "Paper 28",
+        "Paper 29"
+      ],
+      "epistemic_tier": "PROVEN (4D Maxwell Weyl Shielding & Choquet Bounds) + CONDITIONAL (Local Void Ceiling)",
+      "observatories": [
+        "DESI",
+        "Euclid",
+        "Simons Observatory",
+        "CMB-S4",
+        "JWST CCHP",
+        "SH0ES"
+      ],
+      "observable": "Linear galaxy-CMB ISW amplitude A_ISW^lin, supervoid ISW ceiling & local H_0 ceiling",
+      "locked_prediction": {
+        "A_ISW_linear_Weyl_shielded": 1.0,
+        "unshielded_ISW_PROVEN_NOGO": -4.094,
+        "Choquet_supervoid_ceilings": {
+          "static_gz1_sigma8_free": 1.4142,
+          "DES_Y3_box_monotone_k": 1.6536,
+          "localized_z_spike_monotone_k": 2.0709
+        },
+        "disformal_low_ell_Boltzmann_Delta_chi2": 0.9238,
+        "theta_star_locked_global_H0_kms_Mpc": 67.070838,
+        "CLASSIX_120Mpc_compensated_local_H0_ceiling_kms_Mpc": 69.45
+      },
+      "falsification_threshold": "Supersedes legacy P7b: falsified if Euclid x CMB-S4 linear cross-correlation measures |A_ISW^lin - 1.00| > 0.20 at >4 sigma, if spectroscopic 3D supervoid stacks (free of 2D photo-z selection bias) establish A_ISW > 2.20 at >4 sigma, OR if anchor-independent JWST TRGB/JAGB/Cepheid calibrations converge above H_0^loc > 71.5 km/s/Mpc at >4 sigma with zero Cepheid crowding/metallicity offset."
+    },
+    {
+      "id": "M12",
+      "sector": "IV. Galactic Dynamics, Wide Binaries & Strong Lensing",
+      "source_papers": [
+        "Paper 21",
+        "Paper 23"
+      ],
+      "epistemic_tier": "PROVEN (LCDM Algebraic Identity) + CONDITIONAL (Galactic Horizon Realization, Legacy P2+P7a)",
+      "observatories": [
+        "JWST NIRSpec",
+        "ALMA",
+        "ELT HARMONI",
+        "SKA-MID",
+        "Euclid"
+      ],
+      "observable": "Redshift evolution of galactic RAR scale a_0^KH(z): z_dip == z_acc trough & z = 3-6 rise",
+      "locked_prediction": {
+        "formula": "a_0^KH(z) = (5*sqrt(3)/96) c H(z) |1 - q(z)| == (5*sqrt(3)/48) c H(z) |1 - (3/4) Omega_m(z)|",
+        "z_dip_PlanckPR3": 0.631556,
+        "z_dip_TauThetaStar": 0.627045,
+        "dip_ratio_a0_zdip_over_a0_0": [
+          0.93855,
+          0.938975
+        ],
+        "high_z_ratio_z3": [
+          1.6428,
+          1.649
+        ],
+        "high_z_ratio_z5": [
+          2.7968,
+          2.8089
+        ]
+      },
+      "falsification_threshold": "Falsified if pressure-support-corrected outer rotation curves (r >= 8 kpc, >= 5 beams) at z = 2.5-6.0 favor static a_0(z) = const OR pure monotonic a_0(z) proportional to H(z) (CHH-Kin, lacking the z ~ 0.63 dip) over a_0^KH(z) at p < 0.01, OR if joint z = 0.2-1.5 RAR tomography measures |z_dip - z_acc| > 0.15 at >3 sigma."
+    },
+    {
+      "id": "M13",
+      "sector": "IV. Galactic Dynamics, Wide Binaries & Strong Lensing",
+      "source_papers": [
+        "Paper 21"
+      ],
+      "epistemic_tier": "CONDITIONAL (COCA-H1 Halo Unscreening, Legacy P3)",
+      "observatories": [
+        "ESA Gaia DR4 / DR5",
+        "4MOST",
+        "WEAVE"
+      ],
+      "observable": "6D RV-vetted outer Galactic halo wide-binary velocity boost gamma_g",
+      "locked_prediction": {
+        "selection_cut": "R_GC >= 20 kpc or |z_GC| >= 5 kpc, projected separation s = 5 - 15 kAU, multi-epoch RV triple-cleaned",
+        "gamma_g_band": [
+          1.59,
+          1.81
+        ],
+        "solar_neighborhood_disk_EFE": "Strongly EFE-screened at R_GC ~ 8 kpc (g_N,MW ~ 1.8 a_0^KH)"
+      },
+      "falsification_threshold": "Falsified if multi-epoch RV-cleaned Gaia DR4 outer-halo wide binaries measure gamma_g < 1.10 at >3 sigma."
+    },
+    {
+      "id": "M14",
+      "sector": "IV. Galactic Dynamics, Wide Binaries & Strong Lensing",
+      "source_papers": [
+        "Paper 29",
+        "Paper 31"
+      ],
+      "epistemic_tier": "CONDITIONAL (Paper 31 Locked Preregistration SHA-256: 016b2128...)",
+      "observatories": [
+        "Global VLBI",
+        "SKA-VLBI",
+        "ngVLA",
+        "JWST",
+        "ELT MICADO",
+        "Euclid"
+      ],
+      "observable": "Sub-galactic strong-lensing perturber core fraction f_core, Jeans cutoff & cos(2 phi) quadrupole",
+      "locked_prediction": {
+        "primordial_condensate_Jeans_floor_Msun": 24042571962.24371,
+        "minimum_isolated_core_fraction_1e6_Msun": 0.0939,
+        "weak_EFE_e005_core_fraction_B1938V": 0.2474,
+        "aligned_quadrupole_plateau": "Sigma_2 / bar_Sigma_ap -> |L_e| sin^2(alpha) / [2(1 + (L_e/2) sin^2(alpha))] <= 1/3",
+        "SDSS_J0946_slope_requirement": "gamma_{2D}(0.75-1.25 kpc) <= -1.27 requires e_N >= 0.4 or r_c ~ 250-400 pc"
+      },
+      "falsification_threshold": "Falsified by confirmed discovery of a diffuse, coreless dark subhalo in [10^5, 10^9] M_sun with f_core(< 0.1 R_ap) < 0.02 and L_V < 10^4 L_sun, OR high-SNR VLBI perturber reconstructions ruling out the host-aligned cos(2 phi) QUMOND quadrupole in favor of randomly oriented positive oblate NFW cores at >3 sigma."
+    },
+    {
+      "id": "M15",
+      "sector": "V. Strong Gravity, Gravitational Waves, PPN & Lorentz Invariance",
+      "source_papers": [
+        "Paper 27",
+        "Paper 28",
+        "Paper 29",
+        "Paper 30"
+      ],
+      "epistemic_tier": "PROVEN (4D Euclidean W(F_4) & Chiral W^+(F_4) Tensor Theorem) + CONDITIONAL (Lorentzian Continuation)",
+      "observatories": [
+        "LHAASO",
+        "CTA (Cherenkov Telescope Array)",
+        "Fermi-LAT",
+        "SWGO",
+        "Pierre Auger"
+      ],
+      "observable": "Astrophysical gamma-ray & UHECR Lorentz-invariance violation (time-of-flight & birefringence)",
+      "locked_prediction": {
+        "M_star_GeV": 1.406034389613687e+18,
+        "vanishing_operators": "xi^(5) == xi^(6) == xi^(7) == 0 to all loop orders by |W(F_4)| = 1,152 O(4) isotropy AND chiral |W^+(F_4)| = 576 SO(4) isotropy through rank r <= 5",
+        "leading_anisotropy_dimension": "d = 8 (rank r = 6: dim Inv_{W(F_4)} = 16 vs dim Inv_{O(4)} = 15)",
+        "LHAASO_18TeV_dvg_over_c": 6.715003709442397e-56,
+        "LHAASO_18TeV_dt_sec": 6.021446206878025e-39,
+        "GZK_100EeV_dvg_over_c": 6.396703731750493e-29,
+        "UHECR_100EeV_100Mpc_Cherenkov_loss": {
+          "dual_Stueckelberg_Paper27_28": 0.0,
+          "two_channel_AeST_Paper28": 6.13e-08
+        }
+      },
+      "falsification_threshold": "24-cell continuum-limit Lorentz shield falsified immediately if CTA, LHAASO, or GRB polarimetry confirms non-zero d = 5 (linear E/E_QG) or d = 6 (quadratic (E/E_QG)^2) vacuum dispersion or helicity birefringence at any E_QG <= 10^3 M_Pl."
+    },
+    {
+      "id": "M16",
+      "sector": "V. Strong Gravity, Gravitational Waves, PPN & Lorentz Invariance",
+      "source_papers": [
+        "Paper 21"
+      ],
+      "epistemic_tier": "CONDITIONAL (Legacy P5, Scope-Hardened)",
+      "observatories": [
+        "ngEHT",
+        "BHEX (Black Hole Explorer)",
+        "JWST NIRSpec IFU",
+        "ELT"
+      ],
+      "observable": "Sub-uas n = 1, 2 black-hole photon rings coupled with M87 outer-halo transition ell_tau",
+      "locked_prediction": {
+        "Sgr_A_star_Schwarzschild_ref_shadow_uas": 52.1062,
+        "Sgr_A_star_1p5rs_nonKerr_frac_dev": 5.533005376599959e-34,
+        "M87_star_Schwarzschild_ref_shadow_uas": 39.6893,
+        "M87_star_1p5rs_nonKerr_frac_dev": 1.3547364662315277e-27,
+        "Kerr_spin_note": "Standard GR Kerr spin shifts shadow diameter by up to ~4.5-8%, whereas Tau Core non-Kerr deviation at 1.5 r_s is < 1.36e-27",
+        "M87_ell_tau_kpc_band": [
+          3.1701,
+          3.1798
+        ]
+      },
+      "falsification_threshold": "Falsified at >3 sigma if ngEHT/BHEX measures a >1% non-Kerr vacuum photon-ring spacing anomaly in Sgr A* or M87*, OR if dynamical M87 stellar/GC modeling across 1-10 kpc excludes the ell_tau = 3.17-3.18 kpc clock-gradient transition without ad-hoc dark-halo parameters."
+    },
+    {
+      "id": "M17",
+      "sector": "V. Strong Gravity, Gravitational Waves, PPN & Lorentz Invariance",
+      "source_papers": [
+        "Paper 21",
+        "Paper 27",
+        "Paper 28"
+      ],
+      "epistemic_tier": "CONDITIONAL (Legacy P6 + Single-Metric Luminal Tensor Sector)",
+      "observatories": [
+        "LISA",
+        "Einstein Telescope (ET)",
+        "Cosmic Explorer (CE)",
+        "LIGO-Virgo-KAGRA O5"
+      ],
+      "observable": "GW speed c_T, polarization content, horizon area theorem & post-merger ringdown echoes",
+      "locked_prediction": {
+        "c_T_over_c_exact": 1.0,
+        "vector_and_scalar_breathing_GW_polarizations": 0,
+        "post_merger_echo_reflectivity_ceiling": 0.0001,
+        "plaquette_area_law": "Delta N_plaq = Delta A_H / (24 pi ell_P^2) >= 0; cold remnant M_rem = 11.28 M_P"
+      },
+      "falsification_threshold": "Falsified if LVK O5 / LISA / ET / CE detects |c_T/c - 1| > 10^-15, non-zero scalar/vector GW polarizations, classical horizon-area decrease Delta A_H < 0 at >3 sigma, or macroscopic near-horizon echoes |R_echo| >= 10^-2."
+    },
+    {
+      "id": "M18",
+      "sector": "V. Strong Gravity, Gravitational Waves, PPN & Lorentz Invariance",
+      "source_papers": [
+        "Paper 20",
+        "Paper 21",
+        "Paper 27",
+        "Paper 28"
+      ],
+      "epistemic_tier": "CONDITIONAL (Legacy P4 + Preferred-Frame PPN & Atomic-Clock Nullity)",
+      "observatories": [
+        "SKA-PTA",
+        "IPTA DR3",
+        "NANOGrav",
+        "EPTA",
+        "ACES / Optical Space Clocks",
+        "LLR"
+      ],
+      "observable": "3D pulsar-distance clock-shift correlation & preferred-frame PPN parameters alpha_1, alpha_2",
+      "locked_prediction": {
+        "PTA_3D_parallax_clock_shift_ns": 24.21,
+        "PPN_two_channel_Paper28": {
+          "alpha_1": 0.0,
+          "alpha_2": 0.0
+        },
+        "PPN_director_Stueckelberg_Paper27": {
+          "alpha_1": -6.889e-10,
+          "alpha_2": 0.0
+        },
+        "Earth_Sun_screening_eps_rel_max": {
+          "Earth": 3.67e-15,
+          "Sun": 2.12e-12
+        }
+      },
+      "falsification_threshold": "Falsified if SKA-PTA / IPTA DR3 (>= 60 pulsars with precision VLBI/timing parallaxes and <15 ns RMS) constrains the 3D pulsar-distance clock-shift correlation below 8 ns at 99% CL, OR if lunar/pulsar timing detects preferred-frame PPN violations |alpha_1| > 10^-8 or |alpha_2| > 10^-12."
+    }
+  ],
+  "master_preregistration_sha256": "04a42dcdb1bb264d005e2e09703e6b0fc0d86c2c617236cf7f779df4cee5d3b9"
+}
