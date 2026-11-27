@@ -1,0 +1,32 @@
+{
+  "title": "Master Multi-Messenger Blind Preregistration and Quantitative Falsification Atlas for Tau Core Across Sixty Decades of Energy: Particle Physics, Primordial Cosmology, Galactic Dynamics, Strong Lensing, and Quantum-Gravity Lorentz Isotropy",
+  "upload_type": "publication",
+  "publication_type": "article",
+  "description": "Public reproducibility and bilingual (English + Hungarian) manuscript package for Tau Core Paper 32 (v1.0.0). Locks 18 irreversible quantitative falsification tests (M1-M18) across five experimental sectors and 62 decades of probe energy (master_preregistration_sha256: 04a42dcdb1bb264d005e2e09703e6b0fc0d86c2c617236cf7f779df4cee5d3b9; k_new = 0 added free parameters; 15 upstream repository JSON SHA-256 digests verified; NATURE_LEVEL_CLOSURE = false). Transparently reconciles the November 13-15, 2026 legacy manifest (P1-P7), including Paper 28's 4D Maxwell Weyl-shielded ISW closure and Paper 23 (v12.0)'s Planck-theta_* surviving void-volume H2_vol_p1 distance law, alongside first-principles 32D Cl(10) Spin(10) proton-decay Clebsch ratios, second-order Stewart-Lyth Starobinsky-K_4 inflation, Z_16 axion haloscope & WKB birefringence no-go, Euclid disformal shear, Kodama-Hayward a_0^KH(z) trajectory, sub-galactic strong-lensing perturbers, and explicit |W(F_4)| = 1,152 24-cell Lorentz isotropy.",
+  "creators": [
+    {
+      "name": "Olcsák, József",
+      "orcid": "0009-0003-7311-6522"
+    }
+  ],
+  "license": "MIT",
+  "version": "v1.0.0",
+  "access_right": "open",
+  "keywords": [
+    "Tau Core",
+    "blind preregistration",
+    "Spin(10) proton decay",
+    "Starobinsky inflation",
+    "Euclid weak lensing",
+    "Kodama-Hayward acceleration",
+    "strong gravitational lensing",
+    "24-cell Lorentz invariance"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/tau-core-research/tau-core-multimessenger-preregistration-atlas-paper32",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
