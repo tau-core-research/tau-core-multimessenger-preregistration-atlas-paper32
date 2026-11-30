@@ -1769,15 +1769,15 @@ def build_master_preregistration_ledger(
                 },
                 "conditional_2field_kination_ceiling": {
                     "k_UV_eff": 1,
-                    "parameter_note": "log10(f_phi/M_Pl) = -8.8 after COBE/Planck A_s normalization lock",
-                    "n_s_max_2sigma_leptogenesis": 0.97292,
+                    "parameter_note": "log10(f_phi/M_Pl) = -8.62 after COBE/Planck A_s normalization lock",
+                    "n_s_max_2sigma_leptogenesis": 0.97331,
                     "r_at_benchmark": 0.00488,
                 },
             },
             "falsification_threshold": (
                 "Starobinsky-K_4 inflation falsified at >3 sigma if LiteBIRD + CMB-S4 (sigma_r <= 0.0005-0.001) "
                 "measures r < 0.0020 or r > 0.0080, OR measures n_s > 0.975 (exceeding even the conditional "
-                "k_UV,eff = 1 two-field kination leptogenesis ceiling n_s <= 0.9729)."
+                "k_UV,eff = 1 two-field kination leptogenesis ceiling n_s <= 0.9733)."
             ),
         },
         {
@@ -2128,7 +2128,7 @@ def main() -> None:
             ),
             "sector_II_conditional_extensions": (
                 "Baseline Starobinsky-K_4 Presc. I is k = 0; conditional 2-field kination ceiling adds k_UV,eff = 1 "
-                "(log10 f_phi = -8.8 after COBE A_s lock); conditional K_4 low-ell scar adds k_IC = 1 (N_tot)"
+                "(log10 f_phi = -8.62 after COBE A_s lock); conditional K_4 low-ell scar adds k_IC = 1 (N_tot)"
             ),
             "sector_III_IV_AeST_and_void_clock": sector34_str,
         },

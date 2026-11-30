@@ -4,7 +4,8 @@
 
 - **Author:** József Olcsák (ORCID: `0009-0003-7311-6522`)
 - **Date:** 2026-11-27
-- **Master Preregistration Digest (`SHA-256`):** `04a42dcdb1bb264d005e2e09703e6b0fc0d86c2c617236cf7f779df4cee5d3b9`
+- **Master Preregistration Digest (`SHA-256`):** `04a42dcdb1bb264d005e2e09703e6b0fc0d86c2c617236cf7f779df4cee5d3b9` (original lock, 2026-11-27)
+- **Amendment 1 (2026-11-30, working tree, unreleased):** the complete-NLO Starobinsky correction changes one number quoted inside `M5` (two-field leptogenesis ceiling `n_s <= 0.97292 -> 0.97331`; the `M5` falsification criteria are unchanged), one parameter note (`log10(f_phi/M_Pl) = -8.8 -> -8.62`, re-optimized minimax point) and three upstream ledger digests (Paper 24, Paper 28, Paper 29 K4 scar). No entry was changed in response to new observational data. Rerun `scripts/verify_paper32_multimessenger_preregistration_atlas.py` after regenerating the upstream ledgers to obtain the amended digest, and quote both digests in any release.
 - **Audit Status:** Three-round Mandatory 4-Gate Stage-A hostile referee **`PASS`** (`0` Critical, `0` Major, `0` Minor), bilingual EN + HU 8-page PDFs (`ZERO OVERFULL / ZERO WARNINGS`), `NATURE_LEVEL_CLOSURE = false`, `k_new = 0` added free parameters, `15` upstream repository JSON `SHA-256` locks verified.
 
 ## Scope & Key Highlights (`M1–M18` Across 5 Sectors)

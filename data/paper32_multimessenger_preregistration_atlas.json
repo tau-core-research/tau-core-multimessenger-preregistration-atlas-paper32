@@ -7,7 +7,7 @@
   "upstream_conditional_parameter_accounting": {
     "core_algebraic_k0_invariants": "r_seed = 1/4 = 0.25, alpha_OCSR = 5*sqrt(3)/24 = 0.360844, Omega_A/Omega_b = (213*sqrt(3)-20)/65 = 5.368105, ell_*/ell_P = sqrt(24*pi) = 8.683215, M_inf/M_Pl = 5/(12288*pi^3) = 1.312318e-05, s_plaq = 6*pi k_B = 18.849556 k_B, Spin(10) d=6 Clebsch ratios, W(F_4) r<=5 isotropy",
     "sector_I_Spin10_Yukawa_and_SUSY": "PH16_a13_h23 Z_6 subset 2T texture fits 16 effective real GUT Yukawa parameters to 18 low-energy fermion observables (dof = 2); Branch II Split-SUSY specifies (tan(beta), M_sq, M_w, mu) + bilinear-RPV m_nu^RPV in [1.19e-14, 3.56e-9] eV",
-    "sector_II_conditional_extensions": "Baseline Starobinsky-K_4 Presc. I is k = 0; conditional 2-field kination ceiling adds k_UV,eff = 1 (log10 f_phi = -8.8 after COBE A_s lock); conditional K_4 low-ell scar adds k_IC = 1 (N_tot)",
+    "sector_II_conditional_extensions": "Baseline Starobinsky-K_4 Presc. I is k = 0; conditional 2-field kination ceiling adds k_UV,eff = 1 (log10 f_phi = -8.62 after COBE A_s lock); conditional K_4 low-ell scar adds k_IC = 1 (N_tot)",
     "sector_III_IV_AeST_and_void_clock": "Surviving void-volume H2_vol_p1 fixes alpha = alpha_OCSR (k = 0) or fits alpha_hat = 0.397 +- 0.126 (k = 1 check); Paper 29 nonseparable AeST condensate Jeans/weak-lensing benchmark uses locked fiducial (K_B = 0.05, lambda_0 = 50.0, K_2 = 100.0, mu_0 = 0.65 Mpc^-1, d_c = 2.2e-06 [24-cell candidates 1.875e-6, 2.061e-6], alpha_lam = 2.0, alpha_disf = 1.0)"
   },
   "epistemic_scope_statement": "Strict separation enforced across PROVEN mathematical/algebraic theorems, PROVEN NO-GO self-corrections (including Paper 28's supersession of legacy P7b unscreened linear ISW, Paper 23 v12.0's Planck theta_* rejection of unmodulated H2a_p0 / unstitched Forward H2-Sachs in favor of void-volume H2_vol_p1, Paper 26/29's axion birefringence no-go, Paper 30's G_422D, minimal Branch I leptogenesis, and high-tan(beta) Split-SUSY no-gos, and Paper 29's bare a = ell_* 24-cell lattice-matching no-go), CONDITIONAL physical predictions M1-M18, and OPEN UV/non-perturbative frontiers. Retrospective archival benchmarks are NEVER counted as blind prospective holdouts.",
@@ -290,7 +290,7 @@
     {
       "paper": "Paper 24",
       "relative_workspace_path": "tau-core-uv-inflation-leptogenesis-cp-paper24/scripts/paper24_verification_results.json",
-      "sha256": "ee08d3df893b4e2c619cbbc2e235e5adccbec7812618fcccaacda7b2dc277de6"
+      "sha256": "5d2d343f5b06df822647151c35e878360d42463b1092c8a038f38425791c19d6"
     },
     {
       "paper": "Paper 25",
@@ -310,7 +310,7 @@
     {
       "paper": "Paper 28",
       "relative_workspace_path": "tau-core-multiterminal-act-hubble-isw-paper28/paper28_verification_results.json",
-      "sha256": "4bdcc361a01e8a3ef3140d6b7298b8f2e9450a07ae87856618b5307d82a3aa1c"
+      "sha256": "1ac6d8d820d5640c03ee0178b4c29fac51e157aae0885be9f63a38a9f6e6b951"
     },
     {
       "paper": "Paper 29 (FastPT/24-cell)",
@@ -325,7 +325,7 @@
     {
       "paper": "Paper 29 (K4 Scar)",
       "relative_workspace_path": "tau-core-frontier-closures-paper29/data/k4_morphogenesis_scar_results.json",
-      "sha256": "3451bcda1dc2d2d5b74457bcda1f08fb8e7d22a4c835a3453700bc87fe739f94"
+      "sha256": "d22dbace976829b142243ad93e9c8d7112e05ec469bd290b3d83eaf27c41330e"
     },
     {
       "paper": "Paper 29 (Nonseparable AeST Jeans)",
@@ -483,12 +483,12 @@
         },
         "conditional_2field_kination_ceiling": {
           "k_UV_eff": 1,
-          "parameter_note": "log10(f_phi/M_Pl) = -8.8 after COBE/Planck A_s normalization lock",
-          "n_s_max_2sigma_leptogenesis": 0.97292,
+          "parameter_note": "log10(f_phi/M_Pl) = -8.62 after COBE/Planck A_s normalization lock",
+          "n_s_max_2sigma_leptogenesis": 0.97331,
           "r_at_benchmark": 0.00488
         }
       },
-      "falsification_threshold": "Starobinsky-K_4 inflation falsified at >3 sigma if LiteBIRD + CMB-S4 (sigma_r <= 0.0005-0.001) measures r < 0.0020 or r > 0.0080, OR measures n_s > 0.975 (exceeding even the conditional k_UV,eff = 1 two-field kination leptogenesis ceiling n_s <= 0.9729)."
+      "falsification_threshold": "Starobinsky-K_4 inflation falsified at >3 sigma if LiteBIRD + CMB-S4 (sigma_r <= 0.0005-0.001) measures r < 0.0020 or r > 0.0080, OR measures n_s > 0.975 (exceeding even the conditional k_UV,eff = 1 two-field kination leptogenesis ceiling n_s <= 0.9733)."
     },
     {
       "id": "M6",
@@ -870,5 +870,5 @@
       "falsification_threshold": "Falsified if SKA-PTA / IPTA DR3 (>= 60 pulsars with precision VLBI/timing parallaxes and <15 ns RMS) constrains the 3D pulsar-distance clock-shift correlation below 8 ns at 99% CL, OR if lunar/pulsar timing detects preferred-frame PPN violations |alpha_1| > 10^-8 or |alpha_2| > 10^-12."
     }
   ],
-  "master_preregistration_sha256": "04a42dcdb1bb264d005e2e09703e6b0fc0d86c2c617236cf7f779df4cee5d3b9"
+  "master_preregistration_sha256": "16d884eecf68b5b2fb6641307406e44bebbeb252ab83843c2774ae7cf9f8534b"
 }
